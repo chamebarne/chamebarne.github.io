@@ -4,7 +4,7 @@ Here I'll post my writing, and if I can figure out how, my art.
 -----
 *A little about me*
 
-Age: 30
+Age: 31
 
 Likes: philosophy, art, music, fighting games, making jokes online, being a little evil
 
